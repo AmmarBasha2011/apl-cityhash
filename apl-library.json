@@ -1,0 +1,20 @@
+{
+  "name": "cityhash",
+  "package": "cityhash",
+  "version": "1.0.0",
+  "title": "مكتبة cityhash — مكتبة cityhash للغة APL للغة APL",
+  "description": "مكتبة cityhash للغة APL. كلمات عربية للغة APL تلف حزمة cityhash.",
+  "entry": "cityhash_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cityhash"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cityhash"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cityhash"
+}
